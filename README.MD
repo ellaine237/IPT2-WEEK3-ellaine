@@ -1,7 +1,7 @@
 # IPT 2 Week 3 Lab: Mini User Directory from a Public API
 
-**Name:** ellain agcaoili
-**Section:** (3b)
+**Name:** ellaine agcaoili
+**Section:** (3B)
 
 ## Part 3 Test Results
 
